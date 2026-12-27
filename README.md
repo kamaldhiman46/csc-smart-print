@@ -86,7 +86,4 @@
   <a href="terms.html">Terms & Conditions</a> |
   <a href="refund.html">Refund & Cancellation Policy</a>
 </div>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+  
