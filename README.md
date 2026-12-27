@@ -81,6 +81,11 @@
     <a class="brand footer-brand" href="#"><span class="brand-mark">CS</span><span>CSC <b>Smart Print</b><small>DOCUMENT & PRINT SERVICES</small></span></a>
     <p>© <span id="year"></span> CSC Smart Print. All rights reserved.</p>
     <p class="disclaimer">This website provides information about services. Online ordering and payment will be enabled only after the relevant systems are configured and approved.</p>
+  <div class="policy-links">
+  <a href="privacy.html">Privacy Policy</a> |
+  <a href="terms.html">Terms & Conditions</a> |
+  <a href="refund.html">Refund & Cancellation Policy</a>
+</div>
   </footer>
   <script src="script.js"></script>
 </body>
